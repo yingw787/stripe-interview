@@ -10,7 +10,7 @@ python = "^3.11"
 
 
 [tool.poetry.group.dev.dependencies]
-pytest = "^8.1.1"
+pytest = ">=8.1.1,<10.0.0"
 ipdb = "^0.13.13"
 black = "^24.3.0"
 
